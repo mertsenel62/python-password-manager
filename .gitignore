@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+password.json
+master_hash.txt
+secret.key
+.idea/
